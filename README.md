@@ -10,7 +10,7 @@
 - ARIBA LATIF
 
 ## Deployed Link
-
+https://shifacare-lovat.vercel.app/
 ## 1. Problem Statement
 Patients calling or messaging family clinics often experience delayed responses, schedule confusion across multiple part-time specialists, and accidental double bookings. Staff lack a unified real-time view of schedule changes and audit trails, while patients speaking Roman Urdu struggle with rigid English-only booking forms.
 
