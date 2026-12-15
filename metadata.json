@@ -1,0 +1,8 @@
+{
+  "name": "Remix ShifaCare – AI Clinic Booking Assistant",
+  "description": "AI-powered clinic appointment booking, rescheduling, and reception management platform for ShifaCare Family Clinic, Islamabad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,21 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+.next/
+server.js
+
+# Environment Secrets
+.env
+.env.local
+.env.*.local
+
+# Local Database & Runtime State
+data/
+*.db
+*.db-journal
+*.db-wal
+
+# OS & Logs
+.DS_Store
+*.log
+npm-debug.log*
